@@ -1,0 +1,20 @@
+[rpc]
+url = "http://127.0.0.1:8899"
+
+[metis]
+base_url = "http://127.0.0.1:9992"
+
+[jito]
+base_url = "https://amsterdam.mainnet.block-engine.jito.wtf"
+uuids = ["00000000-0000-0000-0000-000000000000"]
+tip_lamports = 10000
+
+[trading]
+base_token = "USDC"
+quote_mints = ["So11111111111111111111111111111111111111112"]
+base_amount = 1000000
+min_profit = 1000
+poll_interval_ms = 500
+
+[wallet]
+private_key = ""
